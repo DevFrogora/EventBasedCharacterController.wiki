@@ -1,2 +1,2 @@
 # Event Based Character Controller
-Main Doc
+This package contains assets for making third person player. Its solve making decouple code  , this package sample is useful for those who don't know how to use design pattern or who not learned design pattern yet.
